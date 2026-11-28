@@ -2,16 +2,16 @@
 
 Download the Fleet Manager app for the City of Groves municipal garage.
 
-**Latest version: 1.3.0** — [go to the download page](https://github.com/freightops-pro/fleet-manager-downloads/releases/latest)
+**Latest version: 1.4.0** — [go to the download page](https://github.com/freightops-pro/fleet-manager-downloads/releases/latest)
 
 | Device | File |
 |---|---|
-| Windows PC (shop terminals, office) | `FleetManager-1.3.0-windows.zip` |
-| Android phone or tablet | `FleetManager-1.3.0-android.apk` |
+| Windows PC (shop terminals, office) | `FleetManager-1.4.0-windows.zip` |
+| Android phone or tablet | `FleetManager-1.4.0-android.apk` |
 
 ## Install on Windows
 
-1. Download `FleetManager-1.3.0-windows.zip`.
+1. Download `FleetManager-1.4.0-windows.zip`.
 2. Right-click the zip and choose **Extract All…**. Pick a permanent place, such as `C:\FleetManager`.
 3. Open the extracted folder and double-click **fleet_manager.exe**.
 4. The first time, Windows may show "Windows protected your PC". Click **More info**, then **Run anyway**.
@@ -21,9 +21,12 @@ Keep every file in the folder together. The app will not start if `fleet_manager
 
 ## Install on Android
 
-1. Download `FleetManager-1.3.0-android.apk` on the phone or tablet.
-2. Open it. If Android asks, allow your browser or file app to **install unknown apps**.
-3. Tap **Install**, then open **Fleet Manager**.
+1. **Updating from 1.3.0 or older?** Uninstall the old Fleet Manager app first. From 1.4.0 the
+   app is signed with the City of Groves release key, and Android won't install it over the old one.
+   Nothing is lost -- all data lives on the server.
+2. Download `FleetManager-1.4.0-android.apk` on the phone or tablet.
+3. Open it. If Android asks, allow your browser or file app to **install unknown apps**.
+4. Tap **Install**, then open **Fleet Manager**.
 
 ## Signing in
 
@@ -35,6 +38,21 @@ your PIN (or use Face ID / fingerprint on a phone). Five wrong PINs, a password 
 **Sign out & forget this device** sends you back to the password screen.
 
 Department heads sign in the same way and see only their own department's vehicle costs.
+
+## What's new in 1.4.0
+
+> **Every PC and phone must update to 1.4.0.** Older versions can no longer reach the data.
+
+- **Secure sign-in.** The database is now locked: nothing can be read or changed without signing
+  in, and each person only gets what their job needs (mechanics the shop, department heads their
+  own department's costs, city staff their own requests).
+- **Import past costs.** Shop Manager → Vehicles → **Import Past Costs** loads repair and expense
+  history from a spreadsheet (CSV or Excel; download the template from the import window).
+  Past repair labor, parts and outside-vendor work count in the right columns of the cost reports.
+- **Delete users.** Shop managers can delete an account from Users → Edit. Anyone with work
+  history can only be deactivated, so the history stays intact.
+- **Clear demo data** now also clears invoices and keeps the lubricant price list.
+- The Android app is signed with the City of Groves release key.
 
 ## What's new in 1.3.0
 
